@@ -10,5 +10,6 @@
   "only_exclamations": 1.0947254113905194,
   "only_sentences": 1.0707775021596604,
   "only_commas": 1.0725012200410529,
-  "only_colons": 1.0803408614259828
+  "only_colons": 1.0803408614259828,
+  "only_links": 1.0973912598897275
 }
